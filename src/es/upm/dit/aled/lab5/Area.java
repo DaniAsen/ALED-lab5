@@ -115,7 +115,6 @@ public class Area {
 		
 		numPatients++;
 		
-		
 	}
 	
 	/**
