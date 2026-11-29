@@ -125,8 +125,8 @@ public class Area {
 	 */
 	// TODO method exit
 	public synchronized void exit(Patient p) {
-		numPatients--;
-		notifyAll();
+		numPatients--; //restamos 1 al número de pacientes ya que sale.
+		notifyAll(); //despertamos a las hebras para que puedan entrar.
 	}
 	/**
 	 * Returns the capacity of the Area. This method must be thread safe.
@@ -135,7 +135,7 @@ public class Area {
 	 */
 	// TODO: method getCapacity
 	public synchronized int getCapacity() {
-		return capacity;
+		return capacity; //te devuelve la capacidad 
 	}
 	
 	/**
@@ -145,7 +145,7 @@ public class Area {
 	 */
 	// TODO: method getNumPatients
 	public synchronized int getNumPatients() {
-		return numPatients;
+		return numPatients; //te devuelve el número de pacientes
 	}
 	
 	/**
