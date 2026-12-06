@@ -154,7 +154,7 @@ public class Area {
 	 * @return The number of Patients waiting to be treated.
 	 */
 	// TODO method getWaiting
-	public synchronized int getWaiting() {
+	public synchronized int getWaiting() { //te devuelve cuantas personas están esperando
 		return waiting;
 	}
 
