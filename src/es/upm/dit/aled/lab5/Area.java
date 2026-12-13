@@ -157,7 +157,7 @@ public class Area {
 	public synchronized int getWaiting() { //te devuelve cuantas personas están esperando
 		return waiting;
 	}
-
+  
 	@Override
 	public int hashCode() {
 		return Objects.hash(name);
